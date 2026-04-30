@@ -1,5 +1,8 @@
 # Data Generation using Modelling and Simulation for Machine Learning
 
+**Submitted By:** Yash Sidana  
+**Roll Number:** 102303973  
+
 This repository contains the solution for the assignment on generating data through simulation and evaluating various Machine Learning models on the generated dataset. 
 
 ## 1. Simulation Tool Chosen
